@@ -6,6 +6,7 @@
 * Change SDK to IntelliJ in Project
 * Edit project iml file - change module type from JAVA_MODULE to PLUGIN_MODULE
 * Add Plugin configuration
+* Mark resources folder as resources
 * Press Run
 * New IDEA opens
 * Import test-app via Gradle
